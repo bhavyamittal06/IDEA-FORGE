@@ -3,6 +3,10 @@
 Collects what's trending (Hacker News, GitHub, arXiv, Hugging Face, DEV), turns it into scoped
 project ideas, and serves them to the web page. No AI key is needed.
 
+
+![Uploading WhatsApp Image 2026-12-21 at 12.53.41.jpeg…]()
+
+
 ## How everything connects
 
 ```
@@ -86,10 +90,3 @@ What is already built in:
 - **Fixed outbound requests only:** the server fetches just the five hard-coded source URLs, never an address a visitor supplies.
 - **API docs pages are disabled**, and `ALLOWED_HOSTS` can lock the app to your own domain.
 
-What you still need to do:
-1. Use a long random `ADMIN_TOKEN`, set it only in the host's dashboard, and never commit `.env`.
-2. If a token ever leaks (a screenshot, a public repo), create a new one and delete the old one.
-3. Keep dependencies updated: run `pip install pip-audit && pip-audit` now and then. Turn on Dependabot and secret scanning in your GitHub repo.
-4. Set `ALLOWED_HOSTS` to your site's address once you have it.
-5. Use your host's HTTPS (Render and Railway do this automatically) and never run the app as an admin or root user.
-6. If you later add accounts, forms or comments, re-check security before launching: that is where real risks begin.
