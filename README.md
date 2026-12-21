@@ -3,8 +3,8 @@
 Collects what's trending (Hacker News, GitHub, arXiv, Hugging Face, DEV), turns it into scoped
 project ideas, and serves them to the web page. No AI key is needed.
 
+<img width="2940" height="1667" alt="WhatsApp Image 2026-12-21 at 12 53 41" src="https://github.com/user-attachments/assets/f85ea4b4-92c5-4574-b8d5-01da829e4165" />
 
-![Uploading WhatsApp Image 2026-12-21 at 12.53.41.jpeg…]()
 
 
 ## How everything connects
