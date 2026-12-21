@@ -1,0 +1,1392 @@
+[
+ {
+  "t": "Agent regression tester",
+  "d": "Record an AI agent’s runs, replay them on a new version, and flag behavior changes in CI.",
+  "i": [
+   "AI agents",
+   "Developer tools"
+  ],
+  "s": [
+   "Python",
+   "Go"
+  ],
+  "tm": "2weeks",
+  "df": "Medium",
+  "st": "Python, SQLite, GitHub Actions",
+  "sig": "Teams are shipping LLM agents and struggling to test them.",
+  "src": "Hacker News",
+  "g": [
+   "placement",
+   "startup",
+   "oss"
+  ],
+  "r": "Shows testing, CI and LLM skills",
+  "k": [
+   "agent",
+   "llm",
+   "eval",
+   "mcp",
+   "claude",
+   "gpt"
+  ]
+ },
+ {
+  "t": "Campus project matchmaker",
+  "d": "Match students who want to build the same kind of project, based on skills and time.",
+  "i": [
+   "Education",
+   "Web apps"
+  ],
+  "s": [
+   "JavaScript",
+   "React"
+  ],
+  "tm": "2weeks",
+  "df": "Easy",
+  "st": "React, Supabase",
+  "sig": "Students keep asking where to find teammates.",
+  "src": "Reddit",
+  "g": [
+   "hackathon",
+   "placement"
+  ],
+  "r": "Full-stack app with real users",
+  "k": [
+   "student",
+   "team",
+   "collaborat",
+   "community",
+   "learn"
+  ]
+ },
+ {
+  "t": "Open-source issue finder",
+  "d": "Rank GitHub ‘good first issue’ items by your language and available time.",
+  "i": [
+   "Developer tools",
+   "Education"
+  ],
+  "s": [
+   "Python",
+   "JavaScript"
+  ],
+  "tm": "weekend",
+  "df": "Easy",
+  "st": "Python, GitHub API",
+  "sig": "Open-source programs open applications every season.",
+  "src": "GitHub",
+  "g": [
+   "oss",
+   "placement"
+  ],
+  "r": "API work plus open-source credibility",
+  "k": [
+   "open source",
+   "open-source",
+   "github",
+   "contribut",
+   "maintainer"
+  ]
+ },
+ {
+  "t": "On-device image classifier for crops",
+  "d": "Run a small model on a phone to spot plant disease from a leaf photo, offline.",
+  "i": [
+   "AI agents",
+   "Climate",
+   "Health"
+  ],
+  "s": [
+   "Python",
+   "ML basics"
+  ],
+  "tm": "semester",
+  "df": "Hard",
+  "st": "PyTorch, TFLite, Android",
+  "sig": "Small models running on-device are a hot area.",
+  "src": "Hugging Face",
+  "g": [
+   "research",
+   "startup"
+  ],
+  "r": "Data, training and deployment",
+  "k": [
+   "on-device",
+   "edge",
+   "mobile",
+   "vision",
+   "image",
+   "tflite",
+   "quantiz"
+  ]
+ },
+ {
+  "t": "Paper-to-code explainer",
+  "d": "Paste an arXiv link and get a summary plus a starter code skeleton of the method.",
+  "i": [
+   "AI agents",
+   "Education"
+  ],
+  "s": [
+   "Python",
+   "ML basics"
+  ],
+  "tm": "2weeks",
+  "df": "Medium",
+  "st": "Python, arXiv API, LLM API",
+  "sig": "New papers appear faster than students can read them.",
+  "src": "arXiv",
+  "g": [
+   "research",
+   "hackathon"
+  ],
+  "r": "LLM pipeline and retrieval",
+  "k": [
+   "paper",
+   "arxiv",
+   "research",
+   "transformer",
+   "benchmark",
+   "diffusion"
+  ]
+ },
+ {
+  "t": "Phishing link checker extension",
+  "d": "A browser extension that scores a link’s risk using URL features and a small model.",
+  "i": [
+   "Security",
+   "Web apps"
+  ],
+  "s": [
+   "JavaScript",
+   "Python"
+  ],
+  "tm": "2weeks",
+  "df": "Medium",
+  "st": "Chrome extension, Python",
+  "sig": "Scam links keep spreading through chats and SMS.",
+  "src": "Reddit",
+  "g": [
+   "placement",
+   "hackathon"
+  ],
+  "r": "Security thinking plus a shipped product",
+  "k": [
+   "phishing",
+   "scam",
+   "malware",
+   "vulnerab",
+   "security",
+   "breach",
+   "extension"
+  ]
+ },
+ {
+  "t": "Expense splitter with receipt scan",
+  "d": "Scan a bill, assign items to friends and generate UPI payment links.",
+  "i": [
+   "Fintech",
+   "Web apps"
+  ],
+  "s": [
+   "JavaScript",
+   "React"
+  ],
+  "tm": "weekend",
+  "df": "Easy",
+  "st": "React, OCR API",
+  "sig": "Group payments are a daily student pain.",
+  "src": "Product Hunt",
+  "g": [
+   "hackathon",
+   "startup"
+  ],
+  "r": "Clear demo and payment flow",
+  "k": [
+   "payment",
+   "upi",
+   "fintech",
+   "bank",
+   "ocr",
+   "receipt",
+   "stripe"
+  ]
+ },
+ {
+  "t": "Robot arm gesture control",
+  "d": "Control a low-cost robot arm with hand gestures from a webcam.",
+  "i": [
+   "Robotics",
+   "AI agents"
+  ],
+  "s": [
+   "Python",
+   "C++"
+  ],
+  "tm": "semester",
+  "df": "Hard",
+  "st": "OpenCV, MediaPipe, Arduino",
+  "sig": "Cheap robotics hardware and vision models are everywhere.",
+  "src": "GitHub",
+  "g": [
+   "research",
+   "hackathon"
+  ],
+  "r": "Hardware plus vision",
+  "k": [
+   "robot",
+   "gesture",
+   "pose",
+   "hand",
+   "arduino",
+   "hardware"
+  ]
+ },
+ {
+  "t": "Log anomaly alerter",
+  "d": "Watch service logs, detect unusual spikes and send a Slack alert.",
+  "i": [
+   "Developer tools",
+   "Security"
+  ],
+  "s": [
+   "Go",
+   "Python"
+  ],
+  "tm": "2weeks",
+  "df": "Medium",
+  "st": "Go, Slack webhooks",
+  "sig": "Observability tools are in high demand in job posts.",
+  "src": "Job trends",
+  "g": [
+   "placement",
+   "oss"
+  ],
+  "r": "Backend and monitoring skills",
+  "k": [
+   "observab",
+   "monitor",
+   "log",
+   "incident",
+   "outage",
+   "devops",
+   "sre"
+  ]
+ },
+ {
+  "t": "Mental-wellness check-in bot",
+  "d": "A private daily check-in that tracks mood trends and suggests simple habits.",
+  "i": [
+   "Health",
+   "Education"
+  ],
+  "s": [
+   "Python",
+   "JavaScript"
+  ],
+  "tm": "weekend",
+  "df": "Easy",
+  "st": "Python, SQLite, simple UI",
+  "sig": "Student stress is a growing campus topic.",
+  "src": "Reddit",
+  "g": [
+   "hackathon"
+  ],
+  "r": "Product thinking and privacy design",
+  "k": [
+   "health",
+   "wellness",
+   "mental",
+   "sleep",
+   "mood"
+  ]
+ },
+ {
+  "t": "Carbon tracker for campus commute",
+  "d": "Log trips and show how much CO2 a class or hostel saves by carpooling.",
+  "i": [
+   "Climate",
+   "Web apps"
+  ],
+  "s": [
+   "JavaScript",
+   "SQL"
+  ],
+  "tm": "2weeks",
+  "df": "Medium",
+  "st": "React, Postgres, maps API",
+  "sig": "Sustainability projects score well at events.",
+  "src": "Devpost",
+  "g": [
+   "hackathon",
+   "startup"
+  ],
+  "r": "Data and dashboards",
+  "k": [
+   "climate",
+   "carbon",
+   "energy",
+   "emission",
+   "solar",
+   "ev "
+  ]
+ },
+ {
+  "t": "Interview question tracker",
+  "d": "Log DSA problems, tag weak topics and get a weekly revision plan.",
+  "i": [
+   "Education",
+   "Developer tools"
+  ],
+  "s": [
+   "SQL",
+   "Java",
+   "JavaScript"
+  ],
+  "tm": "weekend",
+  "df": "Easy",
+  "st": "Any web stack, SQL",
+  "sig": "Placement season starts earlier every year.",
+  "src": "Job trends",
+  "g": [
+   "placement"
+  ],
+  "r": "Complete CRUD app you use yourself",
+  "k": [
+   "interview",
+   "leetcode",
+   "hiring",
+   "job",
+   "career",
+   "algorithm"
+  ]
+ },
+ {
+  "t": "Browser agent for form filling",
+  "d": "An agent that fills repetitive college forms from saved details, with a confirm step before submitting.",
+  "i": [
+   "AI agents",
+   "Web apps"
+  ],
+  "s": [
+   "Python",
+   "JavaScript"
+  ],
+  "tm": "2weeks",
+  "df": "Medium",
+  "st": "Python, Playwright",
+  "sig": "AI agents are one of the fastest-moving areas in tech right now.",
+  "src": "Curated",
+  "g": [
+   "placement",
+   "hackathon",
+   "startup"
+  ],
+  "r": "Hands-on AI work you can demo",
+  "k": [
+   "agent",
+   "browser",
+   "automation",
+   "playwright",
+   "mcp"
+  ]
+ },
+ {
+  "t": "Multi-agent code reviewer",
+  "d": "Several small agents review a pull request for bugs, style and security, then merge their notes.",
+  "i": [
+   "AI agents",
+   "Developer tools"
+  ],
+  "s": [
+   "Python"
+  ],
+  "tm": "2weeks",
+  "df": "Medium",
+  "st": "Python, GitHub API",
+  "sig": "AI agents are one of the fastest-moving areas in tech right now.",
+  "src": "Curated",
+  "g": [
+   "placement",
+   "oss",
+   "hackathon"
+  ],
+  "r": "Hands-on AI work you can demo",
+  "k": [
+   "agent",
+   "review",
+   "pull request",
+   "copilot",
+   "code"
+  ]
+ },
+ {
+  "t": "MCP server for campus data",
+  "d": "Expose timetables and notices to AI assistants through an MCP server.",
+  "i": [
+   "AI agents",
+   "Developer tools",
+   "Education"
+  ],
+  "s": [
+   "Python",
+   "JavaScript"
+  ],
+  "tm": "weekend",
+  "df": "Easy",
+  "st": "Python, MCP SDK",
+  "sig": "AI agents are one of the fastest-moving areas in tech right now.",
+  "src": "Curated",
+  "g": [
+   "hackathon",
+   "oss"
+  ],
+  "r": "Hands-on AI work you can demo",
+  "k": [
+   "mcp",
+   "protocol",
+   "agent",
+   "tool"
+  ]
+ },
+ {
+  "t": "Local RAG for your notes",
+  "d": "Ask questions over your PDFs and notes using a local model, no cloud needed.",
+  "i": [
+   "AI agents",
+   "Education"
+  ],
+  "s": [
+   "Python",
+   "ML basics"
+  ],
+  "tm": "2weeks",
+  "df": "Medium",
+  "st": "Python, Ollama, Chroma",
+  "sig": "AI agents are one of the fastest-moving areas in tech right now.",
+  "src": "Curated",
+  "g": [
+   "placement",
+   "hackathon"
+  ],
+  "r": "Hands-on AI work you can demo",
+  "k": [
+   "rag",
+   "retriev",
+   "local",
+   "ollama",
+   "llama",
+   "embedding"
+  ]
+ },
+ {
+  "t": "Prompt injection test kit",
+  "d": "A set of attack prompts and a runner that tests whether an AI app leaks data.",
+  "i": [
+   "AI agents",
+   "Security"
+  ],
+  "s": [
+   "Python"
+  ],
+  "tm": "2weeks",
+  "df": "Medium",
+  "st": "Python, pytest",
+  "sig": "AI agents are one of the fastest-moving areas in tech right now.",
+  "src": "Curated",
+  "g": [
+   "research",
+   "oss",
+   "placement"
+  ],
+  "r": "Hands-on AI work you can demo",
+  "k": [
+   "prompt injection",
+   "jailbreak",
+   "red team",
+   "guardrail",
+   "safety"
+  ]
+ },
+ {
+  "t": "Canteen pre-order app",
+  "d": "Order and pay ahead, get a pickup number and skip the queue.",
+  "i": [
+   "Web apps",
+   "Fintech"
+  ],
+  "s": [
+   "JavaScript",
+   "SQL"
+  ],
+  "tm": "2weeks",
+  "df": "Medium",
+  "st": "React, Node, Postgres",
+  "sig": "Small, useful web apps are what students ship and show off fastest.",
+  "src": "Curated",
+  "g": [
+   "hackathon",
+   "startup",
+   "placement"
+  ],
+  "r": "A full-stack app with real users",
+  "k": [
+   "order",
+   "delivery",
+   "food",
+   "payment"
+  ]
+ },
+ {
+  "t": "Campus lost and found board",
+  "d": "Post found items with photos and match them to lost reports.",
+  "i": [
+   "Web apps"
+  ],
+  "s": [
+   "JavaScript",
+   "React"
+  ],
+  "tm": "weekend",
+  "df": "Easy",
+  "st": "React, Supabase",
+  "sig": "Small, useful web apps are what students ship and show off fastest.",
+  "src": "Curated",
+  "g": [
+   "placement",
+   "hackathon"
+  ],
+  "r": "A full-stack app with real users",
+  "k": [
+   "image",
+   "photo",
+   "search"
+  ]
+ },
+ {
+  "t": "Club events feed",
+  "d": "One feed for all club events with RSVP and reminders.",
+  "i": [
+   "Web apps",
+   "Education"
+  ],
+  "s": [
+   "JavaScript",
+   "React",
+   "SQL"
+  ],
+  "tm": "2weeks",
+  "df": "Medium",
+  "st": "Next.js, Postgres",
+  "sig": "Small, useful web apps are what students ship and show off fastest.",
+  "src": "Curated",
+  "g": [
+   "placement",
+   "startup"
+  ],
+  "r": "A full-stack app with real users",
+  "k": [
+   "event",
+   "community",
+   "calendar"
+  ]
+ },
+ {
+  "t": "Portfolio site generator",
+  "d": "Fill a form and get a deployable portfolio built from your GitHub repos.",
+  "i": [
+   "Web apps",
+   "Developer tools"
+  ],
+  "s": [
+   "JavaScript",
+   "Python"
+  ],
+  "tm": "weekend",
+  "df": "Easy",
+  "st": "Next.js, GitHub API",
+  "sig": "Small, useful web apps are what students ship and show off fastest.",
+  "src": "Curated",
+  "g": [
+   "placement"
+  ],
+  "r": "A full-stack app with real users",
+  "k": [
+   "portfolio",
+   "github",
+   "static",
+   "vercel",
+   "deploy"
+  ]
+ },
+ {
+  "t": "Offline-first notes app",
+  "d": "A notes app that works with no internet and syncs when you are back online.",
+  "i": [
+   "Web apps",
+   "Developer tools"
+  ],
+  "s": [
+   "JavaScript"
+  ],
+  "tm": "2weeks",
+  "df": "Medium",
+  "st": "PWA, IndexedDB",
+  "sig": "Small, useful web apps are what students ship and show off fastest.",
+  "src": "Curated",
+  "g": [
+   "placement",
+   "research"
+  ],
+  "r": "A full-stack app with real users",
+  "k": [
+   "offline",
+   "pwa",
+   "sync",
+   "local-first",
+   "crdt"
+  ]
+ },
+ {
+  "t": "Line-follower robot with live PID tuner",
+  "d": "Build a line follower and a web page to tune its PID values over Bluetooth.",
+  "i": [
+   "Robotics",
+   "Web apps"
+  ],
+  "s": [
+   "C++",
+   "JavaScript"
+  ],
+  "tm": "2weeks",
+  "df": "Medium",
+  "st": "Arduino, ESP32",
+  "sig": "Cheap hardware and vision models are making robotics projects easier to start.",
+  "src": "Curated",
+  "g": [
+   "hackathon",
+   "placement"
+  ],
+  "r": "Hardware plus software",
+  "k": [
+   "robot",
+   "pid",
+   "arduino",
+   "esp32",
+   "control"
+  ]
+ },
+ {
+  "t": "Warehouse path planner simulation",
+  "d": "Simulate robots finding collision-free routes in a grid warehouse.",
+  "i": [
+   "Robotics",
+   "AI agents"
+  ],
+  "s": [
+   "Python",
+   "C++"
+  ],
+  "tm": "2weeks",
+  "df": "Medium",
+  "st": "Python, A*, pygame",
+  "sig": "Cheap hardware and vision models are making robotics projects easier to start.",
+  "src": "Curated",
+  "g": [
+   "research",
+   "placement"
+  ],
+  "r": "Hardware plus software",
+  "k": [
+   "robot",
+   "path",
+   "planning",
+   "warehouse",
+   "slam"
+  ]
+ },
+ {
+  "t": "Voice-controlled robot car",
+  "d": "Drive a small car with offline voice commands.",
+  "i": [
+   "Robotics",
+   "AI agents"
+  ],
+  "s": [
+   "Python",
+   "C++"
+  ],
+  "tm": "weekend",
+  "df": "Easy",
+  "st": "Raspberry Pi, Vosk",
+  "sig": "Cheap hardware and vision models are making robotics projects easier to start.",
+  "src": "Curated",
+  "g": [
+   "hackathon"
+  ],
+  "r": "Hardware plus software",
+  "k": [
+   "voice",
+   "speech",
+   "robot",
+   "raspberry"
+  ]
+ },
+ {
+  "t": "Password breach checker",
+  "d": "Check a password against known breaches without sending the password itself anywhere.",
+  "i": [
+   "Security",
+   "Web apps"
+  ],
+  "s": [
+   "Python",
+   "JavaScript"
+  ],
+  "tm": "weekend",
+  "df": "Easy",
+  "st": "k-anonymity API, JavaScript",
+  "sig": "Security incidents keep making headlines and employers want people who understand them.",
+  "src": "Curated",
+  "g": [
+   "placement",
+   "hackathon"
+  ],
+  "r": "Security thinking and testing",
+  "k": [
+   "breach",
+   "password",
+   "leak",
+   "hash"
+  ]
+ },
+ {
+  "t": "Network scanner dashboard",
+  "d": "Scan your home network and list devices and open ports in a dashboard.",
+  "i": [
+   "Security",
+   "Developer tools"
+  ],
+  "s": [
+   "Python",
+   "Go"
+  ],
+  "tm": "2weeks",
+  "df": "Medium",
+  "st": "Python, nmap",
+  "sig": "Security incidents keep making headlines and employers want people who understand them.",
+  "src": "Curated",
+  "g": [
+   "placement",
+   "oss"
+  ],
+  "r": "Security thinking and testing",
+  "k": [
+   "network",
+   "scan",
+   "port",
+   "iot",
+   "vulnerab"
+  ]
+ },
+ {
+  "t": "Dependency vulnerability watcher",
+  "d": "Watch a repo's dependencies and alert when a new CVE affects it.",
+  "i": [
+   "Security",
+   "Developer tools"
+  ],
+  "s": [
+   "Go",
+   "Python"
+  ],
+  "tm": "2weeks",
+  "df": "Medium",
+  "st": "Go, OSV API",
+  "sig": "Security incidents keep making headlines and employers want people who understand them.",
+  "src": "Curated",
+  "g": [
+   "placement",
+   "oss",
+   "startup"
+  ],
+  "r": "Security thinking and testing",
+  "k": [
+   "cve",
+   "vulnerab",
+   "supply chain",
+   "dependency",
+   "npm",
+   "pypi"
+  ]
+ },
+ {
+  "t": "Deepfake image detector",
+  "d": "Train a small model to flag edited faces and show why it decided so.",
+  "i": [
+   "Security",
+   "AI agents"
+  ],
+  "s": [
+   "Python",
+   "ML basics"
+  ],
+  "tm": "semester",
+  "df": "Hard",
+  "st": "PyTorch",
+  "sig": "Security incidents keep making headlines and employers want people who understand them.",
+  "src": "Curated",
+  "g": [
+   "research",
+   "startup"
+  ],
+  "r": "Security thinking and testing",
+  "k": [
+   "deepfake",
+   "synthetic",
+   "fake",
+   "detect",
+   "generative"
+  ]
+ },
+ {
+  "t": "Medicine reminder with refill alerts",
+  "d": "Track doses and warn before a refill is due.",
+  "i": [
+   "Health",
+   "Web apps"
+  ],
+  "s": [
+   "JavaScript",
+   "SQL"
+  ],
+  "tm": "weekend",
+  "df": "Easy",
+  "st": "React, SQLite",
+  "sig": "Health and wellness tools are a growing area for student builders.",
+  "src": "Curated",
+  "g": [
+   "hackathon",
+   "placement"
+  ],
+  "r": "A product with a clear user need",
+  "k": [
+   "health",
+   "medic",
+   "reminder"
+  ]
+ },
+ {
+  "t": "Posture checker with webcam",
+  "d": "Use pose detection to nudge you to sit upright while studying.",
+  "i": [
+   "Health",
+   "AI agents"
+  ],
+  "s": [
+   "Python"
+  ],
+  "tm": "weekend",
+  "df": "Easy",
+  "st": "MediaPipe, OpenCV",
+  "sig": "Health and wellness tools are a growing area for student builders.",
+  "src": "Curated",
+  "g": [
+   "hackathon"
+  ],
+  "r": "A product with a clear user need",
+  "k": [
+   "pose",
+   "posture",
+   "vision",
+   "mediapipe",
+   "wellness"
+  ]
+ },
+ {
+  "t": "Clinic finder with queue status",
+  "d": "Show nearby clinics and live wait times submitted by users.",
+  "i": [
+   "Health",
+   "Web apps"
+  ],
+  "s": [
+   "JavaScript",
+   "SQL"
+  ],
+  "tm": "2weeks",
+  "df": "Medium",
+  "st": "React, Postgres, maps API",
+  "sig": "Health and wellness tools are a growing area for student builders.",
+  "src": "Curated",
+  "g": [
+   "startup",
+   "hackathon"
+  ],
+  "r": "A product with a clear user need",
+  "k": [
+   "clinic",
+   "hospital",
+   "health",
+   "map"
+  ]
+ },
+ {
+  "t": "Solar output predictor",
+  "d": "Predict a rooftop's daily solar output from weather data.",
+  "i": [
+   "Climate",
+   "AI agents"
+  ],
+  "s": [
+   "Python",
+   "ML basics"
+  ],
+  "tm": "2weeks",
+  "df": "Medium",
+  "st": "Python, scikit-learn",
+  "sig": "Energy and climate projects stand out at events and in applications.",
+  "src": "Curated",
+  "g": [
+   "research",
+   "placement"
+  ],
+  "r": "Data work with real-world impact",
+  "k": [
+   "solar",
+   "energy",
+   "forecast",
+   "weather",
+   "renewable"
+  ]
+ },
+ {
+  "t": "Campus waste sorting classifier",
+  "d": "Take a photo of an item and learn which bin it goes in.",
+  "i": [
+   "Climate",
+   "AI agents"
+  ],
+  "s": [
+   "Python",
+   "ML basics"
+  ],
+  "tm": "2weeks",
+  "df": "Medium",
+  "st": "Python, TensorFlow Lite",
+  "sig": "Energy and climate projects stand out at events and in applications.",
+  "src": "Curated",
+  "g": [
+   "hackathon",
+   "startup"
+  ],
+  "r": "Data work with real-world impact",
+  "k": [
+   "waste",
+   "recycl",
+   "image",
+   "classif",
+   "vision"
+  ]
+ },
+ {
+  "t": "Electricity bill analyzer",
+  "d": "Upload bills and see usage trends with saving tips.",
+  "i": [
+   "Climate",
+   "Fintech"
+  ],
+  "s": [
+   "Python",
+   "JavaScript"
+  ],
+  "tm": "weekend",
+  "df": "Easy",
+  "st": "Python, charts",
+  "sig": "Energy and climate projects stand out at events and in applications.",
+  "src": "Curated",
+  "g": [
+   "placement",
+   "hackathon"
+  ],
+  "r": "Data work with real-world impact",
+  "k": [
+   "energy",
+   "electric",
+   "power",
+   "grid"
+  ]
+ },
+ {
+  "t": "Budget tracker from SMS",
+  "d": "Parse bank SMS messages into a monthly budget.",
+  "i": [
+   "Fintech",
+   "Web apps"
+  ],
+  "s": [
+   "Python",
+   "JavaScript"
+  ],
+  "tm": "2weeks",
+  "df": "Medium",
+  "st": "Python, Android or web",
+  "sig": "Digital payments and money tools are a daily part of student life.",
+  "src": "Curated",
+  "g": [
+   "placement",
+   "startup"
+  ],
+  "r": "Payments and data handling",
+  "k": [
+   "bank",
+   "payment",
+   "upi",
+   "budget",
+   "fintech"
+  ]
+ },
+ {
+  "t": "Scholarship finder",
+  "d": "Match students to scholarships by marks, category and state.",
+  "i": [
+   "Fintech",
+   "Education"
+  ],
+  "s": [
+   "JavaScript",
+   "SQL"
+  ],
+  "tm": "2weeks",
+  "df": "Medium",
+  "st": "React, Postgres",
+  "sig": "Digital payments and money tools are a daily part of student life.",
+  "src": "Curated",
+  "g": [
+   "startup",
+   "placement"
+  ],
+  "r": "Payments and data handling",
+  "k": [
+   "scholarship",
+   "funding",
+   "grant",
+   "education"
+  ]
+ },
+ {
+  "t": "Fraud pattern detector",
+  "d": "Flag unusual transactions in a sample dataset and explain why.",
+  "i": [
+   "Fintech",
+   "Security",
+   "AI agents"
+  ],
+  "s": [
+   "Python",
+   "ML basics"
+  ],
+  "tm": "2weeks",
+  "df": "Medium",
+  "st": "Python, scikit-learn",
+  "sig": "Digital payments and money tools are a daily part of student life.",
+  "src": "Curated",
+  "g": [
+   "research",
+   "placement"
+  ],
+  "r": "Payments and data handling",
+  "k": [
+   "fraud",
+   "anomal",
+   "transaction",
+   "risk"
+  ]
+ },
+ {
+  "t": "Project scaffolding CLI",
+  "d": "One command sets up a repo with CI, linting and a README.",
+  "i": [
+   "Developer tools"
+  ],
+  "s": [
+   "Go",
+   "Python"
+  ],
+  "tm": "weekend",
+  "df": "Easy",
+  "st": "Go, cobra",
+  "sig": "Developer tooling is in steady demand across job postings.",
+  "src": "Curated",
+  "g": [
+   "placement",
+   "oss"
+  ],
+  "r": "Tooling other developers can use",
+  "k": [
+   "cli",
+   "scaffold",
+   "template",
+   "tooling",
+   "rust",
+   "go"
+  ]
+ },
+ {
+  "t": "API mock server from OpenAPI",
+  "d": "Generate a fake backend from an API spec so frontend work can start early.",
+  "i": [
+   "Developer tools",
+   "Web apps"
+  ],
+  "s": [
+   "JavaScript",
+   "Go"
+  ],
+  "tm": "2weeks",
+  "df": "Medium",
+  "st": "Node, OpenAPI",
+  "sig": "Developer tooling is in steady demand across job postings.",
+  "src": "Curated",
+  "g": [
+   "placement",
+   "oss"
+  ],
+  "r": "Tooling other developers can use",
+  "k": [
+   "api",
+   "openapi",
+   "mock",
+   "rest",
+   "graphql"
+  ]
+ },
+ {
+  "t": "Git commit message helper",
+  "d": "Suggest clear commit messages from a diff using rules or a small model.",
+  "i": [
+   "Developer tools",
+   "AI agents"
+  ],
+  "s": [
+   "Python"
+  ],
+  "tm": "weekend",
+  "df": "Easy",
+  "st": "Python, git hooks",
+  "sig": "Developer tooling is in steady demand across job postings.",
+  "src": "Curated",
+  "g": [
+   "oss",
+   "placement"
+  ],
+  "r": "Tooling other developers can use",
+  "k": [
+   "git",
+   "commit",
+   "diff",
+   "github"
+  ]
+ },
+ {
+  "t": "Flaky test detector",
+  "d": "Run tests repeatedly in CI and report which ones fail at random.",
+  "i": [
+   "Developer tools"
+  ],
+  "s": [
+   "Python",
+   "Java"
+  ],
+  "tm": "2weeks",
+  "df": "Medium",
+  "st": "Python, GitHub Actions",
+  "sig": "Developer tooling is in steady demand across job postings.",
+  "src": "Curated",
+  "g": [
+   "placement",
+   "oss"
+  ],
+  "r": "Tooling other developers can use",
+  "k": [
+   "test",
+   "flaky",
+   "ci",
+   "pipeline",
+   "github actions"
+  ]
+ },
+ {
+  "t": "Self-hosted status page",
+  "d": "Ping your services and publish an uptime page with incident history.",
+  "i": [
+   "Developer tools",
+   "Web apps"
+  ],
+  "s": [
+   "Go",
+   "JavaScript"
+  ],
+  "tm": "2weeks",
+  "df": "Medium",
+  "st": "Go, SQLite",
+  "sig": "Developer tooling is in steady demand across job postings.",
+  "src": "Curated",
+  "g": [
+   "placement",
+   "oss",
+   "startup"
+  ],
+  "r": "Tooling other developers can use",
+  "k": [
+   "uptime",
+   "status",
+   "incident",
+   "outage",
+   "monitor",
+   "observab"
+  ]
+ },
+ {
+  "t": "Adaptive quiz maker",
+  "d": "Generate quizzes that get harder as you answer correctly.",
+  "i": [
+   "Education",
+   "AI agents"
+  ],
+  "s": [
+   "Python",
+   "JavaScript"
+  ],
+  "tm": "2weeks",
+  "df": "Medium",
+  "st": "Python, React",
+  "sig": "Students are always looking for better ways to learn and prepare.",
+  "src": "Curated",
+  "g": [
+   "startup",
+   "hackathon"
+  ],
+  "r": "A product you can test on classmates",
+  "k": [
+   "quiz",
+   "adaptive",
+   "learning",
+   "education",
+   "tutor"
+  ]
+ },
+ {
+  "t": "Peer code review exchange",
+  "d": "Students swap small code samples for feedback and ratings.",
+  "i": [
+   "Education",
+   "Developer tools"
+  ],
+  "s": [
+   "JavaScript",
+   "SQL"
+  ],
+  "tm": "2weeks",
+  "df": "Medium",
+  "st": "React, Node, Postgres",
+  "sig": "Students are always looking for better ways to learn and prepare.",
+  "src": "Curated",
+  "g": [
+   "oss",
+   "startup"
+  ],
+  "r": "A product you can test on classmates",
+  "k": [
+   "review",
+   "mentor",
+   "community",
+   "open source"
+  ]
+ },
+ {
+  "t": "Visual algorithm explainer",
+  "d": "Animated pages showing how sorting, graph and DP algorithms work step by step.",
+  "i": [
+   "Education",
+   "Web apps"
+  ],
+  "s": [
+   "JavaScript"
+  ],
+  "tm": "2weeks",
+  "df": "Medium",
+  "st": "JavaScript, canvas",
+  "sig": "Students are always looking for better ways to learn and prepare.",
+  "src": "Curated",
+  "g": [
+   "placement",
+   "hackathon"
+  ],
+  "r": "A product you can test on classmates",
+  "k": [
+   "algorithm",
+   "visual",
+   "interview",
+   "leetcode",
+   "learn"
+  ]
+ },
+ {
+  "t": "Exam clash finder and revision planner",
+  "d": "Enter subjects and see timetable clashes plus a revision plan.",
+  "i": [
+   "Education",
+   "Web apps"
+  ],
+  "s": [
+   "JavaScript",
+   "Python"
+  ],
+  "tm": "weekend",
+  "df": "Easy",
+  "st": "React, Python",
+  "sig": "Students are always looking for better ways to learn and prepare.",
+  "src": "Curated",
+  "g": [
+   "hackathon",
+   "placement"
+  ],
+  "r": "A product you can test on classmates",
+  "k": [
+   "exam",
+   "schedule",
+   "timetable",
+   "calendar"
+  ]
+ },
+ {
+  "t": "Regional language flashcards",
+  "d": "Spaced-repetition flashcards for Hindi, Marathi or Tamil with audio.",
+  "i": [
+   "Education",
+   "Web apps"
+  ],
+  "s": [
+   "JavaScript",
+   "Python"
+  ],
+  "tm": "2weeks",
+  "df": "Medium",
+  "st": "React, Web Speech API",
+  "sig": "Students are always looking for better ways to learn and prepare.",
+  "src": "Curated",
+  "g": [
+   "startup",
+   "hackathon"
+  ],
+  "r": "A product you can test on classmates",
+  "k": [
+   "language",
+   "translation",
+   "speech",
+   "flashcard",
+   "multilingual"
+  ]
+ }
+]
